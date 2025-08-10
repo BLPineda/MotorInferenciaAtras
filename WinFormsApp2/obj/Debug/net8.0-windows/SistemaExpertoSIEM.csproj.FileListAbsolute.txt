@@ -1,0 +1,14 @@
+C:\Users\Lenin\Downloads\WinFormsApp2\WinFormsApp2\obj\Debug\net8.0-windows\SistemaExpertoSIEM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenin\Downloads\WinFormsApp2\WinFormsApp2\obj\Debug\net8.0-windows\SistemaExpertoSIEM.AssemblyInfoInputs.cache
+C:\Users\Lenin\Downloads\WinFormsApp2\WinFormsApp2\obj\Debug\net8.0-windows\SistemaExpertoSIEM.AssemblyInfo.cs
+C:\Users\Lenin\Downloads\WinFormsApp2\WinFormsApp2\obj\Debug\net8.0-windows\SistemaExpertoSIEM.csproj.CoreCompileInputs.cache
+C:\Users\Lenin\Downloads\WinFormsApp2\WinFormsApp2\bin\Debug\net8.0-windows\SistemaExpertoSIEM.exe
+C:\Users\Lenin\Downloads\WinFormsApp2\WinFormsApp2\bin\Debug\net8.0-windows\SistemaExpertoSIEM.deps.json
+C:\Users\Lenin\Downloads\WinFormsApp2\WinFormsApp2\bin\Debug\net8.0-windows\SistemaExpertoSIEM.runtimeconfig.json
+C:\Users\Lenin\Downloads\WinFormsApp2\WinFormsApp2\bin\Debug\net8.0-windows\SistemaExpertoSIEM.dll
+C:\Users\Lenin\Downloads\WinFormsApp2\WinFormsApp2\bin\Debug\net8.0-windows\SistemaExpertoSIEM.pdb
+C:\Users\Lenin\Downloads\WinFormsApp2\WinFormsApp2\obj\Debug\net8.0-windows\SistemaExpertoSIEM.dll
+C:\Users\Lenin\Downloads\WinFormsApp2\WinFormsApp2\obj\Debug\net8.0-windows\refint\SistemaExpertoSIEM.dll
+C:\Users\Lenin\Downloads\WinFormsApp2\WinFormsApp2\obj\Debug\net8.0-windows\SistemaExpertoSIEM.pdb
+C:\Users\Lenin\Downloads\WinFormsApp2\WinFormsApp2\obj\Debug\net8.0-windows\SistemaExpertoSIEM.genruntimeconfig.cache
+C:\Users\Lenin\Downloads\WinFormsApp2\WinFormsApp2\obj\Debug\net8.0-windows\ref\SistemaExpertoSIEM.dll
